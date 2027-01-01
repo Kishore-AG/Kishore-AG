@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://github.com/Kishore-AG/Kishore-AG/blob/main/assets/profile-hero.svg?raw=true" alt="Kishore A G — AI/ML and Backend Software Engineer" width="100%" />
+</div>
+
+<div align="center">
   <h1>Kishore A G</h1>
   <p><strong>AI/ML &amp; Backend Software Engineer</strong><br/>B.Tech in AI &amp; ML · VIT Chennai</p>
   <a href="https://www.linkedin.com/in/kishore-ag"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
