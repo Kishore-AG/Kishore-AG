@@ -3,7 +3,7 @@
   <p><strong>AI/ML &amp; Backend Software Engineer</strong><br/>B.Tech in AI &amp; ML · VIT Chennai</p>
   <a href="https://www.linkedin.com/in/kishore-ag"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Kishore-AG/KAI-Portfolio"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio project"/></a>
-  <a href="mailto kishoreag22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="mailto:kishoreag22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
   <a href="https://github.com/Kishore-AG"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
 </div>
 
