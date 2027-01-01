@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Kishore A G — AI/ML and Backend Engineer</title>
+  <desc id="desc">A dark navy technology inspired banner with the name Kishore A G and focus areas in AI, machine learning, backend, and applied software.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#101d35"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee" stop-opacity=".9"/><stop offset="1" stop-color="#818cf8" stop-opacity=".55"/></linearGradient>
+    <radialGradient id="mist"><stop stop-color="#2563eb" stop-opacity=".24"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1000" cy="165" r="250" fill="url(#mist)"/>
+  <path d="M0 264 C230 216 360 324 580 268 S930 206 1200 250" fill="none" stroke="#38bdf8" stroke-opacity=".12" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#glow)" stroke-opacity=".45" stroke-width="1.5">
+    <path d="M780 84h86l40 40h93M824 219h68l38-38h108M944 124v56m68-56 50-50m-34 107 48 48"/>
+    <circle cx="780" cy="84" r="4" fill="#22d3ee"/><circle cx="866" cy="84" r="4" fill="#818cf8"/><circle cx="906" cy="124" r="4" fill="#22d3ee"/>
+    <circle cx="999" cy="124" r="4" fill="#818cf8"/><circle cx="824" cy="219" r="4" fill="#22d3ee"/><circle cx="892" cy="219" r="4" fill="#818cf8"/>
+    <circle cx="930" cy="181" r="4" fill="#22d3ee"/><circle cx="1038" cy="181" r="4" fill="#818cf8"/><circle cx="1062" cy="74" r="4" fill="#22d3ee"/><circle cx="1102" cy="229" r="4" fill="#22d3ee"/>
+  </g>
+  <rect x="64" y="57" width="48" height="4" rx="2" fill="#22d3ee"/>
+  <text x="64" y="137" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-1">Kishore A G</text>
+  <text x="66" y="180" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="21">AI/ML &amp; Backend Software Engineer</text>
+  <text x="66" y="225" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">APPLIED AI  /  RELIABLE SYSTEMS  /  VIT CHENNAI</text>
+  <rect x="64" y="258" width="1072" height="1" fill="#94a3b8" opacity=".18"/>
+  <text x="66" y="285" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1.2">BUILDING THOUGHTFUL SOFTWARE FROM MODEL TO API</text>
+</svg>
